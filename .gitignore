@@ -1,0 +1,6 @@
+.pg/
+node_modules/
+.DS_Store
+tests/e2e/.pw-*/
+tests/e2e/test-results/
+docker/test-results/
